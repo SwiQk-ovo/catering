@@ -1,14 +1,14 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.4.5",
+    "versionCode":  12,
+    "versionName":  "1.4.6",
     "patchType":  "full",
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@main/update/app-v1.4.5.apk",
-    "sha256":  "438ca6157db6d113c0c658e30690ea863007aa93e7a1cdd1a0c9684f73758f2f",
-    "size":  18485400,
-    "updateLog":  "1.4.5：局域网扫描 / 播报媒体通道 / 多地址与转发",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@main/update/app-v1.4.6.apk",
+    "sha256":  "a620d16827ea7c57da601d459130e374494f8f0f3efd829a04b7567b76b7ac09",
+    "size":  18501784,
+    "updateLog":  "首次进入引导开启麦克风与安装未知应用权限",
     "forceUpdate":  false,
     "minVersionCode":  0
 }
