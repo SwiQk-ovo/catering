@@ -1,14 +1,14 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.4.9",
+    "versionCode":  16,
+    "versionName":  "1.4.10",
     "patchType":  "full",
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.9.apk",
-    "sha256":  "cf3af3e7a23600963d0774a0fbf7e3649a59b7937cc6e256d46d333e104292d0",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.10.apk",
+    "sha256":  "6cba7a2f8047ae4cf33b9d9ceb983d088db5dd5157267b1e271b816954c72b4b",
     "size":  18501784,
-    "updateLog":  "修复 1.4.7 一直停在启动页（权限引导读取 bug）",
+    "updateLog":  "修复启动页卡死；清单请求加时间戳绕过缓存",
     "forceUpdate":  false,
     "minVersionCode":  0
 }
