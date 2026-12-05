@@ -1,14 +1,14 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.4.6",
+    "versionCode":  13,
+    "versionName":  "1.4.7",
     "patchType":  "full",
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@main/update/app-v1.4.6.apk",
-    "sha256":  "a620d16827ea7c57da601d459130e374494f8f0f3efd829a04b7567b76b7ac09",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@main/update/app-v1.4.7.apk",
+    "sha256":  "ecd0cf7cf47e9ed1b984b9acb87aff6250c21d6315a93c6f411c3bdc18ab875d",
     "size":  18501784,
-    "updateLog":  "首次进入引导开启麦克风与安装未知应用权限",
+    "updateLog":  "新单自动滚到最新；每30分钟自动检查更新",
     "forceUpdate":  false,
     "minVersionCode":  0
 }
