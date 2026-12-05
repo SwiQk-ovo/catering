@@ -5,7 +5,7 @@
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@main/update/app-v1.4.7.apk",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.7.apk",
     "sha256":  "ecd0cf7cf47e9ed1b984b9acb87aff6250c21d6315a93c6f411c3bdc18ab875d",
     "size":  18501784,
     "updateLog":  "新单自动滚到最新；每30分钟自动检查更新",
