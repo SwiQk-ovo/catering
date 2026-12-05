@@ -1,14 +1,14 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.4.10",
+    "versionCode":  17,
+    "versionName":  "1.4.11",
     "patchType":  "full",
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.10.apk",
-    "sha256":  "6cba7a2f8047ae4cf33b9d9ceb983d088db5dd5157267b1e271b816954c72b4b",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.11.apk",
+    "sha256":  "2182a10dd7a44744db434e5d765f734384106f0381b002613c5b6646f0ae14f9",
     "size":  18501784,
-    "updateLog":  "修复启动页卡死；清单请求加时间戳绕过缓存",
+    "updateLog":  "多台后厨同时播报；后厨页去掉新消息提示",
     "forceUpdate":  false,
     "minVersionCode":  0
 }
