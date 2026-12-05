@@ -1,14 +1,14 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.4.8",
+    "versionCode":  15,
+    "versionName":  "1.4.9",
     "patchType":  "full",
     "patchUrl":  "",
     "patchSha256":  "",
     "patchSize":  0,
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.8.apk",
-    "sha256":  "b7ede21a45a965faf034201f72fa440f90e8babb23fd4981268ae4bd1bea7bf9",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/SwiQk-ovo/catering@latest/update/app-v1.4.9.apk",
+    "sha256":  "cf3af3e7a23600963d0774a0fbf7e3649a59b7937cc6e256d46d333e104292d0",
     "size":  18501784,
-    "updateLog":  "取消自动调音量：播报只跟随系统媒体音量",
+    "updateLog":  "修复 1.4.7 一直停在启动页（权限引导读取 bug）",
     "forceUpdate":  false,
     "minVersionCode":  0
 }
